@@ -6,6 +6,9 @@ classifiers (Logistic Regression, Decision Tree, Random Forest) and
 automatically deploys whichever scores highest on the test set, via an
 interactive Streamlit app.
 
+[https://uznwgg284jryck5cwhyyve.streamlit.app/](https://uznwgg284jryck5cwhyyve.streamlit.app/)
+
+
 ## Project Structure
 
 ```
